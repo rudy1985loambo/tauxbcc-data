@@ -1,0 +1,13 @@
+{
+  "date": "2025-10-15",
+  "source": "Banque Centrale du Congo",
+  "rates": {
+    "USD": 2123.45,
+    "EUR": 2289.12,
+    "CDF": 1
+  },
+  "change": {
+    "USD": 0.14,
+    "EUR": 0.20
+  }
+}
